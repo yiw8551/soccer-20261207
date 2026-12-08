@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbor Derby — Lantern Cup Soccer</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #071f18;
+    height: 100%;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, sans-serif;
+  }
+  #wrap {
+    width: 1280px;
+    height: 800px;
+    position: relative;
+  }
+  canvas {
+    display: block;
+    width: 1280px;
+    height: 800px;
+    background: #0b2e22;
+  }
+  #err {
+    position: absolute;
+    left: 8px;
+    bottom: 40px;
+    color: #ffb3ab;
+    font: 13px system-ui, sans-serif;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="err"></div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
